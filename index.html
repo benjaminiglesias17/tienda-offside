@@ -1,0 +1,141 @@
+
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f7f4">
+
+    <title>TIENDA OFFSIDE | Demasiado buena para estar habilitada</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <script defer src="data.js"></script>
+    <script defer src="galerias.js"></script>
+    <script defer src="app.js"></script>
+</head>
+
+<body>
+
+    <header class="topbar">
+        <a class="mini-brand" href="#inicio">
+            TIENDA <b>OFFSIDE</b>
+        </a>
+
+        <button class="cart-pill" id="cartOpen">
+            Mi pedido <span id="cartCount">0</span>
+        </button>
+    </header>
+
+    <main id="inicio">
+        <section class="hero">
+
+            <div class="logo-placeholder">
+                <img src="assets/Logos/LOGO OFFSIDE.png" alt="Logo oficial de Tienda Offside" class="logo-image"> 
+            </div>
+
+            <p class="slogan">
+                DEMASIADO BUENA
+                <span>PARA ESTAR HABILITADA.</span>
+            </p>
+
+            <p class="hero-sub">
+                FÚTBOL · CAMISETAS · IDENTIDAD
+            </p>
+
+            <a class="cta" href="#catalogo">
+                EXPLORAR CATEGORÍAS <span>↘</span>
+            </a>
+
+            <div class="hero-lines" aria-hidden="true"></div>
+
+        </section>
+
+        <section class="catalog" id="catalogo">
+
+            <div class="section-head">
+
+                <div>
+                    <p class="eyebrow">ENCONTRÁ LA TUYA</p>
+                    <h1>EXPLORÁ EL CATÁLOGO<span>.</span></h1>
+                </div>
+
+                <p class="count-label">
+                    <b id="totalCount">243</b> PRODUCTOS
+                </p>
+
+            </div>
+
+            <label class="search-wrap">
+                <span>⌕</span>
+
+                <input
+                    id="search"
+                    type="search"
+                    placeholder="Buscá por equipo, modelo o tipo de producto..."
+                >
+
+                <kbd>BUSCAR</kbd>
+            </label>
+
+            <div class="browse-title" id="browseTitle">
+                ELEGÍ UNA CATEGORÍA
+            </div>
+
+            <nav
+                class="categories"
+                id="categories"
+                aria-label="Categorías principales"
+            ></nav>
+
+            <div class="crumbs hidden" id="crumbs">
+                <button data-home>Inicio</button>
+            </div>
+
+            <div class="subcategories" id="subcategories"></div>
+
+            <div class="results-head hidden" id="resultsHead">
+                <h2 id="resultsTitle"></h2>
+                <span id="resultsCount"></span>
+            </div>
+
+            <div class="products" id="products"></div>
+
+            <p class="empty hidden" id="empty">
+                No encontramos productos con esa búsqueda.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <b>TIENDA OFFSIDE</b>
+        <span>DEMASIADO BUENA PARA ESTAR HABILITADA.</span>
+    </footer>
+
+    <aside class="cart-panel hidden" id="cartPanel">
+
+        <div class="cart-head">
+            <h2>MI PEDIDO</h2>
+            <button id="cartClose" aria-label="Cerrar">✕</button>
+        </div>
+
+        <div id="cartItems" class="cart-items"></div>
+
+        <button id="sendOrder" class="cta full">
+            CONTINUAR POR WHATSAPP ↗
+        </button>
+
+        <p class="cart-note">
+            El pedido se prepara para consultar.
+            No se realiza ningún pago en la web.
+        </p>
+
+    </aside>
+
+    <div class="scrim hidden" id="scrim"></div>
+
+</body>
+</html>
